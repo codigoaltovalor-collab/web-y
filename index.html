@@ -1,12 +1,253 @@
+
 <!DOCTYPE html>
 <html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>web yon</title>
+    <meta name="description" content="WEB-YON, catálogo de productos para tu hogar, tecnología, belleza y moda.">
+    <title>WEB-YON | Tu tienda digital</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>web yon</h1>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="logo">WEB<span>-YON</span></a>
+
+            <nav class="nav">
+                <a href="#inicio">Inicio</a>
+                <a href="#categorias">Categorías</a>
+                <a href="#productos">Productos</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Contacto</a>
+            </nav>
+
+            <a class="nav-whatsapp"
+               href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20productos."
+               target="_blank">
+                WhatsApp
+            </a>
+        </div>
+    </header>
+
+    <!-- PORTADA -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="eyebrow">BIENVENIDO A WEB-YON</span>
+            <h1>Encuentra lo que buscas.<br><span>Compra de forma fácil.</span></h1>
+            <p>Descubre productos para tu hogar, tecnología, belleza y estilo de vida.</p>
+
+            <a href="#productos" class="btn-primary">Explorar catálogo</a>
+        </div>
+    </section>
+
+    <!-- CATEGORÍAS -->
+    <section class="section container" id="categorias">
+        <div class="section-heading">
+            <span class="eyebrow">EXPLORA</span>
+            <h2>Nuestras categorías</h2>
+            <p>Encuentra productos según lo que necesitas.</p>
+        </div>
+
+        <div class="categories-grid">
+            <a href="#hogar" class="category-card">
+                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=700" alt="Productos para el hogar">
+                <div><h3>Hogar</h3><span>Ver productos →</span></div>
+            </a>
+
+            <a href="#tecnologia" class="category-card">
+                <img src="https://images.unsplash.com/photo-1498049794561-7780e7231661?w=700" alt="Tecnología">
+                <div><h3>Tecnología</h3><span>Ver productos →</span></div>
+            </a>
+
+            <a href="#belleza" class="category-card">
+                <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700" alt="Belleza">
+                <div><h3>Belleza</h3><span>Ver productos →</span></div>
+            </a>
+
+            <a href="#moda" class="category-card">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700" alt="Moda">
+                <div><h3>Moda</h3><span>Ver productos →</span></div>
+            </a>
+        </div>
+    </section>
+
+    <!-- PRODUCTOS -->
+    <section class="section products-section" id="productos">
+        <div class="container">
+            <div class="section-heading">
+                <span class="eyebrow">NUESTRO CATÁLOGO</span>
+                <h2>Productos destacados</h2>
+                <p>Consulta disponibilidad y precios directamente por WhatsApp.</p>
+            </div>
+
+            <div class="products-grid">
+
+                <article class="product-card" id="hogar">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800" alt="Decoración para el hogar">
+                        <span class="product-tag">Hogar</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Decoración para el hogar</h3>
+                        <p>Detalles para darle un nuevo estilo a tus espacios.</p>
+                        <div class="product-bottom">
+                            <span>Consultar precio</span>
+                            <a href="https://wa.me/50242855390?text=Hola%2C%20me%20interesa%20el%20producto%20de%20decoraci%C3%B3n%20para%20el%20hogar." target="_blank">Consultar ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" id="tecnologia">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800" alt="Audífonos">
+                        <span class="product-tag">Tecnología</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Audífonos modernos</h3>
+                        <p>Disfruta tu música y contenido favorito.</p>
+                        <div class="product-bottom">
+                            <span>Consultar precio</span>
+                            <a href="https://wa.me/50242855390?text=Hola%2C%20me%20interesan%20los%20aud%C3%ADfonos." target="_blank">Consultar ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" id="belleza">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=800" alt="Productos de belleza">
+                        <span class="product-tag">Belleza</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Cuidado personal</h3>
+                        <p>Productos para tu rutina de cuidado personal.</p>
+                        <div class="product-bottom">
+                            <span>Consultar precio</span>
+                            <a href="https://wa.me/50242855390?text=Hola%2C%20me%20interesan%20los%20productos%20de%20cuidado%20personal." target="_blank">Consultar ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" id="moda">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800" alt="Reloj de moda">
+                        <span class="product-tag">Moda</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Relojes y accesorios</h3>
+                        <p>Complementos para darle personalidad a tu estilo.</p>
+                        <div class="product-bottom">
+                            <span>Consultar precio</span>
+                            <a href="https://wa.me/50242855390?text=Hola%2C%20me%20interesan%20los%20relojes%20y%20accesorios." target="_blank">Consultar ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800" alt="Calzado deportivo">
+                        <span class="product-tag">Moda</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Calzado deportivo</h3>
+                        <p>Comodidad y estilo para cada ocasión.</p>
+                        <div class="product-bottom">
+                            <span>Consultar precio</span>
+                            <a href="https://wa.me/50242855390?text=Hola%2C%20me%20interesa%20el%20calzado%20deportivo." target="_blank">Consultar ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800" alt="Cámara fotográfica">
+                        <span class="product-tag">Tecnología</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Accesorios tecnológicos</h3>
+                        <p>Complementos útiles para tus dispositivos.</p>
+                        <div class="product-bottom">
+                            <span>Consultar precio</span>
+                            <a href="https://wa.me/50242855390?text=Hola%2C%20me%20interesan%20los%20accesorios%20tecnol%C3%B3gicos." target="_blank">Consultar ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800" alt="Bolso de moda">
+                        <span class="product-tag">Moda</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bolsos y accesorios</h3>
+                        <p>Encuentra complementos para tu día a día.</p>
+                        <div class="product-bottom">
+                            <span>Consultar precio</span>
+                            <a href="https://wa.me/50242855390?text=Hola%2C%20me%20interesan%20los%20bolsos%20y%20accesorios." target="_blank">Consultar ↗</a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- OFERTA -->
+    <section class="promo">
+        <div class="container promo-content">
+            <div>
+                <span class="eyebrow">WEB-YON</span>
+                <h2>¿Buscas algo en particular?</h2>
+                <p>Escríbenos y te ayudaremos a encontrarlo.</p>
+            </div>
+            <a href="https://wa.me/50242855390?text=Hola%2C%20estoy%20buscando%20un%20producto%20en%20particular." target="_blank" class="btn-light">Consultar ahora</a>
+        </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section class="section container" id="nosotros">
+        <div class="about">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1000" alt="Experiencia de compra">
+            </div>
+
+            <div class="about-content">
+                <span class="eyebrow">CONÓCENOS</span>
+                <h2>Compras fáciles, atención directa.</h2>
+                <p>En WEB-YON queremos ayudarte a encontrar productos útiles y atractivos sin complicaciones.</p>
+                <p>Consulta nuestros productos, pregunta por disponibilidad y recibe atención directamente por WhatsApp.</p>
+                <a href="https://wa.me/50242855390?text=Hola%2C%20quiero%20conocer%20m%C3%A1s%20sobre%20WEB-YON." target="_blank" class="btn-primary">Hablar con nosotros</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contact-section" id="contacto">
+        <div class="container contact-content">
+            <span class="eyebrow">ESTAMOS PARA AYUDARTE</span>
+            <h2>¿Tienes alguna consulta?</h2>
+            <p>Comunícate directamente con nosotros.</p>
+            <a href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20WEB-YON." target="_blank" class="btn-primary">Escribir por WhatsApp</a>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#inicio" class="logo">WEB<span>-YON</span></a>
+            <p>Tu tienda digital. Encuentra lo que necesitas.</p>
+            <p class="copyright">© 2026 WEB-YON. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a class="floating-whatsapp"
+       href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20sus%20productos."
+       target="_blank"
+       aria-label="Contactar por WhatsApp">
+        WhatsApp
+    </a>
+
 </body>
 </html>
