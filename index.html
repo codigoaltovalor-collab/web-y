@@ -4,436 +4,337 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="WEB-YON: descubre productos para tu hogar, tecnología, belleza, moda y mucho más. Atención personalizada por WhatsApp.">
-  <meta name="theme-color" content="#101d32">
-  <title>WEB-YON | Todo lo que necesitas</title>
-  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="WEB-YON: fragancias, moda, accesorios y productos seleccionados. Descubre una nueva forma de comprar.">
+  <meta name="theme-color" content="#09131f">
+  <title>WEB-YON | Estilo que te representa</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-</head>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
+  <link rel="stylesheet" href="style.css">
+</head>
 <body>
 
-  <!-- AVISO SUPERIOR -->
-  <div class="topbar">
-    <p>Descubre productos para cada momento de tu vida</p>
+  <div class="announcement">
+    WEB-YON · Descubre algo que vaya contigo
   </div>
 
-  <!-- ENCABEZADO -->
   <header class="header">
     <div class="container nav-container">
-
       <a href="#inicio" class="logo">
-        WEB<span>-</span>YON
-        <small>TIENDA ONLINE</small>
+        <span class="logo-symbol">W<span>Y</span></span>
+        <span class="logo-text">WEB-YON<small>TIENDA MULTIMARCA</small></span>
       </a>
 
-      <nav class="nav" id="nav">
-        <a href="#inicio">Inicio</a>
-        <a href="#categorias">Categorías</a>
-        <a href="#catalogo">Catálogo</a>
-        <a href="#como-comprar">Cómo comprar</a>
-        <a href="#contacto">Contacto</a>
-      </nav>
-
-      <a class="nav-whatsapp"
-         href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20WEB-YON."
-         target="_blank" rel="noopener">
-        <span>Consultar</span>
-        <span class="arrow">↗</span>
-      </a>
-
-      <button class="menu-toggle" id="menu-toggle"
-              aria-label="Abrir menú" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
       </button>
 
+      <nav class="nav" id="navigation">
+        <a href="#inicio">Inicio</a>
+        <a href="#fragancias">Fragancias</a>
+        <a href="#moda">Moda y accesorios</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto" class="nav-contact">Contáctanos</a>
+      </nav>
     </div>
   </header>
 
   <main>
 
-    <!-- PORTADA -->
     <section class="hero" id="inicio">
-      <div class="hero-glow glow-one"></div>
-      <div class="hero-glow glow-two"></div>
-
+      <div class="hero-overlay"></div>
       <div class="container hero-content">
-
-        <div class="hero-text">
-          <div class="eyebrow">
-            <span class="status-dot"></span>
-            BIENVENIDO A WEB-YON
-          </div>
-
-          <h1>
-            Todo lo que necesitas,
-            <span>en un solo lugar.</span>
-          </h1>
-
-          <p class="hero-description">
-            Explora un mundo de productos para tu hogar, tecnología,
-            belleza, moda y mucho más. Encuentra lo que buscas con
-            atención personalizada.
-          </p>
-
-          <div class="hero-buttons">
-            <a href="#categorias" class="btn btn-primary">
-              Explorar categorías <span>→</span>
-            </a>
-
-            <a href="#como-comprar" class="btn btn-secondary">
-              ¿Cómo comprar?
-            </a>
-          </div>
-
-          <div class="hero-note">
-            <span class="note-icon">✓</span>
-            Atención directa y personalizada por WhatsApp
-          </div>
+        <span class="eyebrow">DESCUBRE · ELIGE · DISFRUTA</span>
+        <h1>Tu estilo.<br><span>Tu esencia.</span><br>Tu elección.</h1>
+        <p>
+          Fragancias, moda y productos seleccionados
+          para acompañar tu estilo de vida.
+        </p>
+        <div class="hero-buttons">
+          <a href="#fragancias" class="btn btn-primary">Explorar fragancias</a>
+          <a href="#categorias" class="btn btn-outline">Descubrir la tienda</a>
         </div>
-
-        <div class="hero-visual">
-          <div class="visual-card main-visual">
-            <div class="visual-label">DESCUBRE ALGO NUEVO</div>
-
-            <div class="visual-orbit orbit-one"></div>
-            <div class="visual-orbit orbit-two"></div>
-
-            <div class="visual-center">
-              <span class="visual-symbol">W</span>
-              <span class="visual-symbol-small">Y</span>
-            </div>
-
-            <div class="visual-floating floating-one">
-              <span>⌂</span>
-              <small>Hogar</small>
-            </div>
-
-            <div class="visual-floating floating-two">
-              <span>⌁</span>
-              <small>Tecnología</small>
-            </div>
-
-            <div class="visual-floating floating-three">
-              <span>✦</span>
-              <small>Estilo</small>
-            </div>
-
-            <div class="visual-bottom">
-              <span>WEB-YON</span>
-              <span>TODO EN UN LUGAR</span>
-            </div>
-          </div>
-        </div>
-
+      </div>
+      <div class="hero-bottom">
+        <span>WEB-YON</span>
+        <span>ESTILO QUE TE REPRESENTA</span>
       </div>
     </section>
 
-    <!-- BENEFICIOS -->
-    <section class="benefits">
-      <div class="container benefits-grid">
-
-        <article class="benefit">
-          <div class="benefit-icon">✦</div>
-          <div>
-            <h3>Variedad de productos</h3>
-            <p>Diferentes categorías en un solo lugar.</p>
-          </div>
-        </article>
-
-        <article class="benefit">
-          <div class="benefit-icon">◎</div>
-          <div>
-            <h3>Atención personalizada</h3>
-            <p>Resolvemos tus consultas directamente.</p>
-          </div>
-        </article>
-
-        <article class="benefit">
-          <div class="benefit-icon">✓</div>
-          <div>
-            <h3>Compra bajo confirmación</h3>
-            <p>Consultamos disponibilidad antes de confirmar.</p>
-          </div>
-        </article>
-
+    <section class="intro-strip">
+      <div class="container intro-grid">
+        <div>
+          <span class="intro-number">01</span>
+          <p>Productos seleccionados</p>
+        </div>
+        <div>
+          <span class="intro-number">02</span>
+          <p>Atención personalizada</p>
+        </div>
+        <div>
+          <span class="intro-number">03</span>
+          <p>Pedidos bajo confirmación</p>
+        </div>
       </div>
     </section>
 
-    <!-- CATEGORÍAS -->
-    <section class="section categories-section" id="categorias">
+    <section class="section fragrance-section" id="fragancias">
       <div class="container">
-
         <div class="section-heading">
           <div>
-            <span class="section-kicker">EXPLORA WEB-YON</span>
-            <h2>Encuentra tu próxima elección.</h2>
-            <p>Descubre nuestras categorías y encuentra lo que necesitas.</p>
+            <span class="eyebrow dark-eyebrow">NUESTRA SELECCIÓN DESTACADA</span>
+            <h2>El mundo de las <span>fragancias</span></h2>
           </div>
-          <span class="heading-decoration">01 / 05</span>
+          <p>
+            Aromas que expresan personalidad, transmiten
+            emociones y dejan huella.
+          </p>
         </div>
 
-        <div class="categories-grid">
+        <div class="fragrance-banner">
+          <div class="fragrance-copy">
+            <span class="small-label">WEB-YON FRAGANCIAS</span>
+            <h3>Hay aromas que<br>hablan por ti.</h3>
+            <p>
+              Explora próximamente nuestra selección
+              de fragancias para hombre, mujer y unisex.
+            </p>
+            <a class="text-link" href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informacion%20sobre%20las%20fragancias%20de%20WEB-YON.">
+              Consultar fragancias <span>↗</span>
+            </a>
+          </div>
+          <div class="fragrance-image"></div>
+        </div>
 
-          <a href="#catalogo" class="category-card category-home">
-            <div class="category-top">
-              <span class="category-number">01</span>
-              <span class="category-icon">⌂</span>
+        <div class="fragrance-types">
+          <article class="type-card">
+            <div class="type-image men-image"></div>
+            <div class="type-content">
+              <span>01 / MASCULINAS</span>
+              <h3>Para él</h3>
+              <p>Personalidad, carácter y presencia.</p>
             </div>
+          </article>
+
+          <article class="type-card">
+            <div class="type-image women-image"></div>
+            <div class="type-content">
+              <span>02 / FEMENINAS</span>
+              <h3>Para ella</h3>
+              <p>Elegancia, delicadeza y expresión.</p>
+            </div>
+          </article>
+
+          <article class="type-card">
+            <div class="type-image arabian-image"></div>
+            <div class="type-content">
+              <span>03 / PERFUMERÍA ÁRABE</span>
+              <h3>Esencias únicas</h3>
+              <p>Descubre nuevos mundos olfativos.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="fashion-section section" id="moda">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow dark-eyebrow">TU PERSONALIDAD EN CADA DETALLE</span>
+            <h2>Moda y <span>accesorios</span></h2>
+          </div>
+          <p>
+            Los detalles hacen la diferencia.
+            Encuentra complementos para tu estilo.
+          </p>
+        </div>
+
+        <div class="fashion-grid">
+          <article class="fashion-card fashion-large">
+            <div class="fashion-photo watch-photo"></div>
+            <div class="fashion-info">
+              <span>ESTILO Y PERSONALIDAD</span>
+              <h3>Relojes</h3>
+              <a href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informacion%20sobre%20relojes.">Consultar disponibilidad ↗</a>
+            </div>
+          </article>
+
+          <article class="fashion-card">
+            <div class="fashion-photo bags-photo"></div>
+            <div class="fashion-info">
+              <span>COMPLEMENTOS</span>
+              <h3>Bolsos y carteras</h3>
+              <a href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informacion%20sobre%20bolsos%20y%20carteras.">Consultar disponibilidad ↗</a>
+            </div>
+          </article>
+
+          <article class="fashion-card">
+            <div class="fashion-photo glasses-photo"></div>
+            <div class="fashion-info">
+              <span>ESTILO URBANO</span>
+              <h3>Lentes y accesorios</h3>
+              <a href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informacion%20sobre%20accesorios.">Consultar disponibilidad ↗</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="categories-section section" id="categorias">
+      <div class="container">
+        <div class="center-heading">
+          <span class="eyebrow">MUCHO MÁS POR DESCUBRIR</span>
+          <h2>Un mundo de posibilidades</h2>
+          <p>Estamos construyendo una selección para diferentes gustos y estilos.</p>
+        </div>
+
+        <div class="category-grid">
+          <a class="category-card home-category" href="https://wa.me/50242855390?text=Hola%2C%20quiero%20consultar%20por%20productos%20para%20el%20hogar.">
             <div>
+              <span>01</span>
               <h3>Hogar</h3>
-              <p>Ideas y artículos para tus espacios.</p>
-              <span class="category-link">Explorar <b>↗</b></span>
+              <p>Detalles que transforman espacios.</p>
             </div>
           </a>
 
-          <a href="#catalogo" class="category-card category-tech">
-            <div class="category-top">
-              <span class="category-number">02</span>
-              <span class="category-icon">⌁</span>
-            </div>
+          <a class="category-card tech-category" href="https://wa.me/50242855390?text=Hola%2C%20quiero%20consultar%20por%20tecnologia.">
             <div>
+              <span>02</span>
               <h3>Tecnología</h3>
-              <p>Accesorios y productos tecnológicos.</p>
-              <span class="category-link">Explorar <b>↗</b></span>
+              <p>Accesorios para tu día a día.</p>
             </div>
           </a>
 
-          <a href="#catalogo" class="category-card category-beauty">
-            <div class="category-top">
-              <span class="category-number">03</span>
-              <span class="category-icon">✧</span>
-            </div>
+          <a class="category-card beauty-category" href="https://wa.me/50242855390?text=Hola%2C%20quiero%20consultar%20por%20productos%20de%20belleza.">
             <div>
+              <span>03</span>
               <h3>Belleza</h3>
-              <p>Detalles para el cuidado personal.</p>
-              <span class="category-link">Explorar <b>↗</b></span>
+              <p>Cuidados y complementos personales.</p>
             </div>
           </a>
-
-          <a href="#catalogo" class="category-card category-fashion">
-            <div class="category-top">
-              <span class="category-number">04</span>
-              <span class="category-icon">◇</span>
-            </div>
-            <div>
-              <h3>Moda</h3>
-              <p>Estilo y accesorios para cada ocasión.</p>
-              <span class="category-link">Explorar <b>↗</b></span>
-            </div>
-          </a>
-
-          <a href="#catalogo" class="category-card category-accessories">
-            <div class="category-top">
-              <span class="category-number">05</span>
-              <span class="category-icon">✦</span>
-            </div>
-            <div>
-              <h3>Accesorios</h3>
-              <p>Pequeños detalles que hacen la diferencia.</p>
-              <span class="category-link">Explorar <b>↗</b></span>
-            </div>
-          </a>
-
         </div>
       </div>
     </section>
 
-    <!-- CATÁLOGO -->
-    <section class="section catalog-section" id="catalogo">
+    <section class="coming-section">
+      <div class="container coming-content">
+        <span class="eyebrow">ESTAMOS PREPARANDO ALGO ESPECIAL</span>
+        <h2>Calidad antes que cantidad.</h2>
+        <p>
+          Nuestro catálogo está en preparación.
+          Estamos seleccionando productos y proveedores
+          para ofrecerte una experiencia de compra confiable.
+        </p>
+        <a class="btn btn-primary" href="https://wa.me/50242855390?text=Hola%2C%20quiero%20conocer%20las%20novedades%20de%20WEB-YON.">
+          Quiero conocer las novedades
+        </a>
+      </div>
+    </section>
+
+    <section class="section how-section" id="nosotros">
       <div class="container">
-
-        <div class="section-heading">
-          <div>
-            <span class="section-kicker">NUESTRO CATÁLOGO</span>
-            <h2>Productos que te pueden interesar.</h2>
-            <p>Estamos preparando nuestra selección de productos.</p>
-          </div>
-          <span class="heading-decoration">02 / 05</span>
-        </div>
-
-        <div class="catalog-empty">
-          <div class="empty-icon">✦</div>
-          <span class="empty-kicker">MUY PRONTO</span>
-          <h3>Estamos preparando algo especial.</h3>
-          <p>
-            Pronto encontrarás aquí productos seleccionados de nuestras
-            diferentes categorías. Mientras tanto, puedes consultarnos
-            por el artículo que estás buscando.
-          </p>
-          <a class="btn btn-primary"
-             href="https://wa.me/50242855390?text=Hola%2C%20estoy%20buscando%20un%20producto%20y%20quisiera%20consultar%20si%20lo%20pueden%20conseguir."
-             target="_blank" rel="noopener">
-            Consultar un producto <span>↗</span>
-          </a>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- PROPUESTA DE VALOR -->
-    <section class="promise-section">
-      <div class="container promise-content">
-        <div class="promise-symbol">W<span>Y</span></div>
-        <div class="promise-text">
-          <span class="section-kicker">NUESTRA IDEA</span>
-          <h2>Una tienda, muchas posibilidades.</h2>
-          <p>
-            En WEB-YON queremos hacer más sencillo encontrar productos
-            de distintas categorías, con comunicación clara y atención
-            cercana en cada consulta.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- CÓMO COMPRAR -->
-    <section class="section how-section" id="como-comprar">
-      <div class="container">
-
-        <div class="section-heading">
-          <div>
-            <span class="section-kicker">FÁCIL Y SENCILLO</span>
-            <h2>¿Cómo comprar?</h2>
-            <p>Te acompañamos durante el proceso de tu pedido.</p>
-          </div>
-          <span class="heading-decoration">03 / 05</span>
+        <div class="center-heading">
+          <span class="eyebrow dark-eyebrow">UNA FORMA SENCILLA DE COMPRAR</span>
+          <h2>¿Cómo funciona?</h2>
+          <p>Te acompañamos durante el proceso de consulta y compra.</p>
         </div>
 
         <div class="steps-grid">
-
-          <article class="step-card">
+          <article class="step">
             <span class="step-number">01</span>
-            <div class="step-icon">⌕</div>
-            <h3>Elige tu producto</h3>
-            <p>
-              Explora nuestras categorías o cuéntanos qué producto
-              estás buscando.
-            </p>
+            <h3>Descubre</h3>
+            <p>Explora nuestras categorías y encuentra lo que buscas.</p>
           </article>
-
-          <article class="step-card">
+          <article class="step">
             <span class="step-number">02</span>
-            <div class="step-icon">◎</div>
-            <h3>Consulta disponibilidad</h3>
-            <p>
-              Escríbenos para verificar existencia, precio y condiciones
-              de tu pedido.
-            </p>
+            <h3>Consulta</h3>
+            <p>Escríbenos para consultar precio y disponibilidad.</p>
           </article>
-
-          <article class="step-card">
+          <article class="step">
             <span class="step-number">03</span>
-            <div class="step-icon">✓</div>
-            <h3>Confirma tu pedido</h3>
-            <p>
-              Una vez confirmados los detalles, coordinamos contigo
-              la entrega.
-            </p>
+            <h3>Confirma</h3>
+            <p>Verificamos los detalles y coordinamos tu pedido.</p>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- CONTACTO -->
     <section class="contact-section" id="contacto">
-      <div class="container contact-container">
-
-        <div class="contact-text">
-          <span class="section-kicker">ESTAMOS PARA AYUDARTE</span>
-          <h2>¿Buscas algo en particular?</h2>
+      <div class="container contact-content">
+        <div>
+          <span class="eyebrow">ESTAMOS PARA AYUDARTE</span>
+          <h2>Hablemos de lo que buscas.</h2>
           <p>
-            Cuéntanos qué necesitas. Escríbenos y con gusto revisaremos
-            cómo podemos ayudarte a encontrarlo.
+            ¿Tienes alguna pregunta o quieres conocer nuestros productos?
+            Escríbenos y con gusto te atenderemos.
           </p>
-
-          <a class="btn btn-light"
-             href="https://wa.me/50242855390?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20un%20producto%20en%20WEB-YON."
-             target="_blank" rel="noopener">
-            Hablar por WhatsApp <span>↗</span>
-          </a>
         </div>
-
-        <div class="contact-decoration">
-          <div class="contact-circle circle-one"></div>
-          <div class="contact-circle circle-two"></div>
-          <div class="contact-brand">WEB-YON</div>
-          <span>Tu próxima elección comienza aquí.</span>
-        </div>
-
+        <a class="btn btn-light" href="https://wa.me/50242855390?text=Hola%2C%20bienvenido%20a%20WEB-YON.%20Quiero%20informacion.">
+          <span>WhatsApp</span> ↗
+        </a>
       </div>
     </section>
 
   </main>
 
-  <!-- PIE DE PÁGINA -->
   <footer class="footer">
     <div class="container footer-main">
-
       <div class="footer-brand">
         <a href="#inicio" class="logo footer-logo">
-          WEB<span>-</span>YON
-          <small>TIENDA ONLINE</small>
+          <span class="logo-symbol">W<span>Y</span></span>
+          <span class="logo-text">WEB-YON<small>TIENDA MULTIMARCA</small></span>
         </a>
-        <p>Todo lo que necesitas, en un solo lugar.</p>
+        <p>Estilo que te representa.</p>
       </div>
 
-      <div class="footer-links">
+      <div class="footer-column">
         <h4>Explora</h4>
+        <a href="#fragancias">Fragancias</a>
+        <a href="#moda">Moda y accesorios</a>
         <a href="#categorias">Categorías</a>
-        <a href="#catalogo">Catálogo</a>
-        <a href="#como-comprar">Cómo comprar</a>
       </div>
 
-      <div class="footer-links">
-        <h4>Atención</h4>
-        <a href="#contacto">Contáctanos</a>
-        <a href="https://wa.me/50242855390"
-           target="_blank" rel="noopener">WhatsApp</a>
+      <div class="footer-column">
+        <h4>Información</h4>
+        <a href="#nosotros">Cómo comprar</a>
+        <a href="#contacto">Contacto</a>
+        <a href="https://wa.me/50242855390">WhatsApp</a>
       </div>
-
     </div>
 
     <div class="container footer-bottom">
       <p>© <span id="year"></span> WEB-YON. Todos los derechos reservados.</p>
-      <p>Hecho para descubrir nuevas posibilidades.</p>
+      <p>Guatemala</p>
     </div>
   </footer>
 
-  <!-- BOTÓN FLOTANTE WHATSAPP -->
-  <a class="whatsapp-float"
-     href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20WEB-YON."
-     target="_blank" rel="noopener"
-     aria-label="Contactar por WhatsApp">
-    <span>✆</span>
+  <a class="whatsapp-float" href="https://wa.me/50242855390?text=Hola%2C%20quiero%20informacion%20de%20WEB-YON." target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+    <span>WA</span>
   </a>
 
-  <!-- FUNCIONES DEL MENÚ -->
   <script>
-    const menuToggle = document.getElementById("menu-toggle");
-    const nav = document.getElementById("nav");
+    const menuToggle = document.getElementById("menuToggle");
+    const navigation = document.getElementById("navigation");
 
     menuToggle.addEventListener("click", () => {
-      const isOpen = nav.classList.toggle("active");
-      menuToggle.classList.toggle("open", isOpen);
-      menuToggle.setAttribute("aria-expanded", isOpen);
+      const isOpen = navigation.classList.toggle("active");
+      menuToggle.classList.toggle("active", isOpen);
+      menuToggle.setAttribute("aria-expanded", String(isOpen));
     });
 
     document.querySelectorAll(".nav a").forEach(link => {
       link.addEventListener("click", () => {
-        nav.classList.remove("active");
-        menuToggle.classList.remove("open");
+        navigation.classList.remove("active");
+        menuToggle.classList.remove("active");
         menuToggle.setAttribute("aria-expanded", "false");
       });
     });
 
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
+    document.getElementById("year").textContent = new Date().getFullYear();
   </script>
 
 </body>
